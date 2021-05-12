@@ -1,5 +1,3 @@
-# NetApp ONTAP Ansible Collection
-
 ## Versioning
 [Releasing, Versioning and Deprecation](https://github.com/ansible-collections/netapp/issues/93)
 
