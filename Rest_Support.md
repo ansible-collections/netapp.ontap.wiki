@@ -1,129 +1,136 @@
-This page list which ansible modules support REST and Zapi apis. Our goal it for all modules to support Rest (with an exception of a few zapi only modules)
+This page list which ONTAP Api the Ansible modules currently support. 
+Most ansible modules will have REST support, any modules that will not support Rest will be called out below.
 
- Module | Zapi Support | Rest Support | Note |
-| ----------- | ----------- |  ----------- | ----------- |
-| na_ontap_active_directory   | | | |
-| na_ontap_aggregate   | | | |
-| na_ontap_autosupport   | | | |
-| na_ontap_autosupport_invoke   | | | |
-| na_ontap_broadcast_domain   | | | |
-| na_ontap_broadcast_domain_ports   | | | |
-| na_ontap_cg_snapshot   | | | |
-| na_ontap_cifs   | | | |
-| na_ontap_cifs_acl   | | | |
-| na_ontap_cifs_local_group_member   | | | |
-| na_ontap_cifs_local_user_modify   | | | |
-| na_ontap_cifs_local_user_set_password   | | | |
-| na_ontap_cifs_server   | | | |
-| na_ontap_cluster   | | | |
-| na_ontap_cluster_ha   | | | |
-| na_ontap_cluster_peer   | | | |
+###Notes
+1. even if REST support is added, some options that were available with ZAPI may not be supported in REST.
+2. new options may be added in REST, but not in ZAPI.
+3. `na_ontap_rest_cli` and `na_ontap_rest_info` should be used in preference to `na_ontap_command` and `na_ontap_info`, but the output formats are different.
+
+ Module | Zapi Support | Rest Support | Minimum ONTAP version for Rest |  Note |
+| ----------- | ----------- |  ----------- | ----------- |----------- |
+| na_ontap_active_directory   | Yes | | |
+| na_ontap_aggregate   | Yes | | |
+| na_ontap_autosupport   | Yes | Yes | 9.6 |
+| na_ontap_autosupport_invoke   | Yes | Yes | 9.6 |
+| na_ontap_broadcast_domain   | Yes | | |
+| na_ontap_broadcast_domain_ports   | Yes | | |
+| na_ontap_cg_snapshot   | Yes | | |
+| na_ontap_cifs   | Yes | | |
+| na_ontap_cifs_acl   | Yes | | |
+| na_ontap_cifs_local_group_member   | Yes | Yes | 9.6 |
+| na_ontap_cifs_local_user_modify   | Yes| Yes | 9.6 |
+| na_ontap_cifs_local_user_set_password  | Yes | | |
+| na_ontap_cifs_server   | Yes | | |
+| na_ontap_cluster   | Yes | | |
+| na_ontap_cluster_ha   | Yes | | |
+| na_ontap_cluster_peer   | Yes | | |
 | na_ontap_command   | Yes | No | |
-| na_ontap_debug   | | | |
-| na_ontap_disk_options   | | | |
-| na_ontap_disks   | | | |
-| na_ontap_dns   | | | |
-| na_ontap_domain_tunnel   | | | |
-| na_ontap_efficiency_policy   | | | |
-| na_ontap_export_policy   | | | |
-| na_ontap_export_policy_rule   | | | |
-| na_ontap_fcp   | | | |
-| na_ontap_fdsd   | | | |
-| na_ontap_fdsp   | | | |
-| na_ontap_fdspt   | | | |
-| na_ontap_fdss   | | | |
-| na_ontap_file_directory_policy   | | | |
-| na_ontap_firewall_policy   | | | |
-| na_ontap_firmware_upgrade   | | | |
-| na_ontap_flexcache   | | | |
-| na_ontap_fpolicy_event   | | | |
-| na_ontap_fpolicy_ext_engine   | | | |
-| na_ontap_fpolicy_policy   | | | |
-| na_ontap_fpolicy_scope   | | | |
-| na_ontap_fpolicy_status   | | | |
-| na_ontap_igroup   | | | |
-| na_ontap_igroup_initiator   | | | |
-| na_ontap_info   | Yes | No | na_ontap_rest_info for rest|
-| na_ontap_ipspace   | | | |
-| na_ontap_iscsi   | | | |
-| na_ontap_iscsi_security   | | | |
-| na_ontap_job_schedule   | | | |
-| na_ontap_kerberos_realm   | | | |
-| na_ontap_ldap   | | | |
-| na_ontap_ldap_client   | | | |
-| na_ontap_license   | | | |
-| na_ontap_log_forward   | | | |
-| na_ontap_login_messages   | | | |
-| na_ontap_lun   | | | |
-| na_ontap_lun_copy   | | | |
-| na_ontap_lun_map   | | | |
-| na_ontap_lun_map_reporting_nodes   | | | |
-| na_ontap_mcc_mediator   | | | |
-| na_ontap_metrocluster   | | | |
-| na_ontap_metrocluster_dr_group   | | | |
-| na_ontap_motd   | | | |
-| na_ontap_name_service_switch   | | | |
-| na_ontap_ndmp   | | | |
-| na_ontap_net_ifgrp   | | | |
-| na_ontap_net_port   | | | |
-| na_ontap_net_routes   | | | |
-| na_ontap_net_subnet   | | | |
-| na_ontap_net_vlan   | | | |
-| na_ontap_nfs   | | | |
-| na_ontap_node   | | | |
-| na_ontap_ntfs_dacl   | | | |
-| na_ontap_ntfs_sd   | | | |
-| na_ontap_ntp   | | | |
-| na_ontap_nvme   | | | |
-| na_ontap_nvme_namespace   | | | |
-| na_ontap_nvme_subsystem   | | | |
-| na_ontap_object_store   | | | |
-| na_ontap_partitions   | | | |
-| na_ontap_ports   | | | |
-| na_ontap_portset   | | | |
-| na_ontap_publickey   | | | |
-| na_ontap_qos_adaptive_policy_group   | | | |
-| na_ontap_qos_policy_group   | | | |
-| na_ontap_qtree   | | | |
-| na_ontap_quota_policy   | | | |
-| na_ontap_quotas   | | | |
+| na_ontap_debug   | Yes | Yes | 9.6 | This module check for common error and connection issues |
+| na_ontap_disk_options   | No | Yes |9.6 | | 
+| na_ontap_disks   | Yes | Yes | 9.6 |
+| na_ontap_dns   | Yes | Yes | 9.6 |
+| na_ontap_domain_tunnel   | No | Yes | 9.7 | | 
+| na_ontap_efficiency_policy   | Yes | | |
+| na_ontap_export_policy   | Yes | Yes | 9.6 |
+| na_ontap_export_policy_rule   | Yes | | |
+| na_ontap_fcp   | Yes | | |
+| na_ontap_fdsd   | No | Yes | 9.6 |
+| na_ontap_fdsp   | No | Yes | 9.6 |
+| na_ontap_fdspt   | No | Yes | 9.6 |
+| na_ontap_fdss   | No | Yes | 9.6 |
+| na_ontap_file_directory_policy   | Yes | | |
+| na_ontap_firewall_policy   | Yes | | |
+| na_ontap_firmware_upgrade   | Yes | | |
+| na_ontap_flexcache   | Yes | Partial | 9.9.1 | Only some options have rest support
+| na_ontap_fpolicy_event   | Yes | Yes | 9.6 |
+| na_ontap_fpolicy_ext_engine   | Yes | Yes | 9.6 |
+| na_ontap_fpolicy_policy   | Yes | Yes | 9.6 |
+| na_ontap_fpolicy_scope   | Yes | Yes | 9.6 |
+| na_ontap_fpolicy_status   | Yes | Yes | 9.6 |
+| na_ontap_igroup   | Yes | Partial| 9.9.1 | Only some options have rest support
+| na_ontap_igroup_initiator   | Yes | | |
+| na_ontap_info   | Yes | No | | na_ontap_rest_info for rest|
+| na_ontap_interface   | Yes |  |  | |
+| na_ontap_ipspace   | Yes | Yes | 9.6 |
+| na_ontap_iscsi   | Yes | | |
+| na_ontap_iscsi_security   | No | Yes | 9.6 |
+| na_ontap_job_schedule   | Yes | Yes | 9.6 |
+| na_ontap_kerberos_realm   | Yes | | |
+| na_ontap_ldap   | Yes | | |
+| na_ontap_ldap_client   | Yes | | |
+| na_ontap_license   | Yes | | |
+| na_ontap_log_forward   | Yes | Yes | 9.6 |
+| na_ontap_login_messages   | Yes | Yes | |
+| na_ontap_lun   | Yes | Partial | 9.8 | Only Some options have rest support
+| na_ontap_lun_copy   | Yes | | |
+| na_ontap_lun_map   | Yes | | |
+| na_ontap_lun_map_reporting_nodes   | Yes | | |
+| na_ontap_mcc_mediator   | No | Yes | 9.8 |
+| na_ontap_metrocluster   | No | Yes | 9.8 |
+| na_ontap_metrocluster_dr_group   | no | Yes | 9.8 |
+| na_ontap_motd   | Yes | | |
+| na_ontap_name_service_switch   | Yes | | |
+| na_ontap_ndmp   | Yes | Yes | 9.6 |
+| na_ontap_net_ifgrp   | Yes | | |
+| na_ontap_net_port   | Yes | | |
+| na_ontap_net_routes   | Yes | Yes | 9.6 |
+| na_ontap_net_subnet   | Yes | | |
+| na_ontap_net_vlan   | Yes | | |
+| na_ontap_nfs   | Yes | | |
+| na_ontap_node   | Yes | Yes | 9.6 |
+| na_ontap_ntfs_dacl   | Yes | | |
+| na_ontap_ntfs_sd   | Yes | | |
+| na_ontap_ntp   | Yes | | |
+| na_ontap_nvme   | Yes | | |
+| na_ontap_nvme_namespace   | Yes | | |
+| na_ontap_nvme_subsystem   | Yes | | |
+| na_ontap_object_store   | Yes | Yes | 9.6 |
+| na_ontap_partitions   | No | Yes | 9.6 |
+| na_ontap_ports   | Yes | | |
+| na_ontap_portset   | Yes | | |
+| na_ontap_publickey   | No | Yes | 9.7 |
+| na_ontap_qos_adaptive_policy_group   | Yes | | |
+| na_ontap_qos_policy_group   | Yes | | |
+| na_ontap_qtree   | Yes | Yes | 9.6 |
+| na_ontap_quota_policy   | Yes | | |
+| na_ontap_quotas   | Yes | | |
 | na_ontap_rest_cli   | No | Yes | |
 | na_ontap_rest_info   | No | Yes | |
 | na_ontap_restit   | No | Yes | |
-| na_ontap_security_certificates   | | | |
-| na_ontap_security_config   | | | |
-| na_ontap_security_key_manager   | | | |
-| na_ontap_service_policy   | | | |
-| na_ontap_service_processor_network   | | | |
-| na_ontap_snaplock_clock   | | | |
-| na_ontap_snapmirror   | | | |
-| na_ontap_snapmirror_policy   | | | |
-| na_ontap_snapshot   | | | |
-| na_ontap_snapshot_policy   | | | |
-| na_ontap_snmp   | | | |
-| na_ontap_snmp_traphosts   | | | |
-| na_ontap_software_update   | | | |
-| na_ontap_ssh_command   | | | |
-| na_ontap_storage_auto_giveback   | | | |
-| na_ontap_storage_failover   | | | |
-| na_ontap_svm   | | | |
-| na_ontap_svm_options   | | | |
-| na_ontap_ucadapter   | | | |
-| na_ontap_unix_group   | | | |
-| na_ontap_unix_user   | | | |
-| na_ontap_user   | | | |
-| na_ontap_user_role   | | | |
-| na_ontap_volume   | | | |
-| na_ontap_volume_autosize   | | | |
-| na_ontap_volume_clone   | | | |
-| na_ontap_volume_efficiency   | | | |
-| na_ontap_volume_snaplock   | | | |
-| na_ontap_vscan   | | | |
-| na_ontap_vscan_on_access_policy   | | | |
-| na_ontap_vscan_on_demand_task   | | | |
-| na_ontap_vscan_scanner_pool   | | | |
-| na_ontap_vserver_cifs_security   | | | |
-| na_ontap_vserver_peer   | | | |
-| na_ontap_wait_for_condition   | | | |
-| na_ontap_wwpn_alias   | | | |
+| na_ontap_security_certificates   | Yes | Yes | 9.6 |
+| na_ontap_security_config   | Yes | Yes | 9.6 |
+| na_ontap_security_key_manager   | Yes | | |
+| na_ontap_service_policy   | No | Yes | 9.8 |
+| na_ontap_service_processor_network   | Yes | | |
+| na_ontap_snaplock_clock   | Yes | Yes | 9.6 |
+| na_ontap_snapmirror   | Yes | | |
+| na_ontap_snapmirror_policy   | Yes | Yes | 9.6 |
+| na_ontap_snapshot   | Yes | Partial | 9.6 | Only Some options have rest support
+| na_ontap_snapshot_policy   | Yes | | |
+| na_ontap_snmp   | Yes | Yes | 9.6 |
+| na_ontap_snmp_traphosts   | No | Yes | 9.6 |
+| na_ontap_software_update   | Yes | | |
+| na_ontap_ssh_command   | Yes | | |
+| na_ontap_storage_auto_giveback   | Yes | Yes | 9.6 |
+| na_ontap_storage_failover   | Yes | Yes  | 9.6 |
+| na_ontap_svm   | Yes | Yes | 9.6 |
+| na_ontap_svm_options   | Yes | | |
+| na_ontap_ucadapter   | Yes | | |
+| na_ontap_unix_group   | Yes | | |
+| na_ontap_unix_user   | Yes | | |
+| na_ontap_user   | Yes | Yes | 9.6 |
+| na_ontap_user_role   | Yes | | |
+| na_ontap_volume   | Yes | Partial | 9.6 | Only Some options have rest support
+| na_ontap_volume_autosize   | Yes | Yes | 9.6 |
+| na_ontap_volume_clone   | Yes | | |
+| na_ontap_volume_efficiency   | Yes | Yes  | 9.6 |
+| na_ontap_volume_snaplock   | Yes | | |
+| na_ontap_vscan   | Yes | Yes | 9.6 |
+| na_ontap_vscan_on_access_policy   | Yes | | |
+| na_ontap_vscan_on_demand_task   | Yes | | |
+| na_ontap_vscan_scanner_pool   | Yes | Yes | 9.6 |
+| na_ontap_vserver_cifs_security   | Yes | | |
+| na_ontap_vserver_peer   | Yes | | |
+| na_ontap_wait_for_condition   | Yes | | |
+| na_ontap_wwpn_alias   | No | Yes | 9.6 |
 | na_ontap_zapit   | Yes | No | |
