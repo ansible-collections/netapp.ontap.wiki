@@ -24,7 +24,7 @@ Most ansible modules will have REST support, any modules that will not support R
 | na_ontap_cluster   | Yes | | |
 | na_ontap_cluster_ha   | Yes | | |
 | na_ontap_cluster_peer   | Yes | | |
-| na_ontap_command   | Yes | No | |
+| na_ontap_command   | Yes | No | | requires console access and cluster admin permissions
 | na_ontap_debug   | Yes | Yes | 9.6 | This module check for common error and connection issues |
 | na_ontap_disk_options   | No | Yes |9.6 | | 
 | na_ontap_disks   | Yes | Yes | 9.6 |
