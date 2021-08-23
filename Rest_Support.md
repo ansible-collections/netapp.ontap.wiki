@@ -60,7 +60,7 @@ Most ansible modules will have REST support, any modules that will not support R
 | na_ontap_ldap_client   | Yes | | |
 | na_ontap_license   | Yes | | |
 | na_ontap_log_forward   | Yes | Yes | 9.6 |
-| na_ontap_login_messages   | Yes | Yes | |
+| na_ontap_login_messages   | Yes | Yes | 9.6 |
 | na_ontap_lun   | Yes | Partial | 9.8 | Only Some options have rest support
 | na_ontap_lun_copy   | Yes | | |
 | na_ontap_lun_map   | Yes | | |
@@ -94,9 +94,9 @@ Most ansible modules will have REST support, any modules that will not support R
 | na_ontap_qtree   | Yes | Yes | 9.6 |
 | na_ontap_quota_policy   | Yes | | |
 | na_ontap_quotas   | Yes | | |
-| na_ontap_rest_cli   | No | Yes | |
-| na_ontap_rest_info   | No | Yes | |
-| na_ontap_restit   | No | Yes | |
+| na_ontap_rest_cli   | No | Yes |9.6 |
+| na_ontap_rest_info   | No | Yes | 9.6 |
+| na_ontap_restit   | No | Yes | 9.6 |
 | na_ontap_security_certificates   | Yes | Yes | 9.6 |
 | na_ontap_security_config   | Yes | Yes | 9.6 |
 | na_ontap_security_key_manager   | Yes | | |
