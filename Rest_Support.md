@@ -128,7 +128,7 @@ Most ansible modules will have REST support, any modules that will not support R
 | na_ontap_vscan                            | Yes | Yes | 19.10.0 | 9.6 |
 | na_ontap_vscan_on_access_policy           | Yes | | | |
 | na_ontap_vscan_on_demand_task             | Yes | | | |
-| na_ontap_vscan_scanner_pool               | Yes | Yes | <TODo> | 9.6 |
+| na_ontap_vscan_scanner_pool               | Yes | Yes | 19.10.0 | 9.6 |
 | na_ontap_vserver_cifs_security            | Yes | | | |
 | na_ontap_vserver_peer                     | Yes | | | |
 | na_ontap_wait_for_condition               | Yes | | | |
