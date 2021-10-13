@@ -50,7 +50,7 @@ Most ansible modules will have REST support, any modules that will not support R
 | na_ontap_igroup                           | Yes | Partial| | 9.9.1 | Only some options have rest support
 | na_ontap_igroup_initiator                 | Yes | | | |
 | na_ontap_info                             | Yes | No | | | na_ontap_rest_info for rest|
-| na_ontap_interface                        | Yes | Yes | <TODO> | 9.7 | Requires use_rest: always |
+| na_ontap_interface                        | Yes | Yes | 21.13.0 | 9.7 | Requires use_rest: always |
 | na_ontap_ipspace                          | Yes | Yes | 19.10.0 | 9.6 |
 | na_ontap_iscsi                            | Yes | | | |
 | na_ontap_iscsi_security                   | No | Yes | 19.10.0| 9.6 |
@@ -75,7 +75,7 @@ Most ansible modules will have REST support, any modules that will not support R
 | na_ontap_net_port                         | Yes | | | |
 | na_ontap_net_routes                       | Yes | Yes | 19.10.0 | 9.6 |
 | na_ontap_net_subnet                       | Yes | | | |
-| na_ontap_net_vlan                         | Yes | | | |
+| na_ontap_net_vlan                         | Yes | Yes | 21.13.0 | 9.8 |
 | na_ontap_nfs                              | Yes | | | |
 | na_ontap_node                             | Yes | Yes | 21.3.0 | 9.6 |
 | na_ontap_ntfs_dacl                        | Yes | | | |
@@ -84,7 +84,7 @@ Most ansible modules will have REST support, any modules that will not support R
 | na_ontap_nvme                             | Yes | | | |
 | na_ontap_nvme_namespace                   | Yes | | | |
 | na_ontap_nvme_subsystem                   | Yes | | | |
-| na_ontap_object_store                     | Yes | Yes |<todo>| 9.6 |
+| na_ontap_object_store                     | Yes | Yes |19.10.0| 9.6 |
 | na_ontap_partitions                       | No | Yes | 21.8.0 | 9.6 |
 | na_ontap_ports                            | Yes | | | |
 | na_ontap_portset                          | Yes | | | |
@@ -94,7 +94,7 @@ Most ansible modules will have REST support, any modules that will not support R
 | na_ontap_qtree                            | Yes | Yes | 19.10.0 | 9.6 |
 | na_ontap_quota_policy                     | Yes | | | |
 | na_ontap_quotas                           | Yes | | | |
-| na_ontap_rest_cli                         | No | Yes | <todo> | 9.6 |
+| na_ontap_rest_cli                         | No | Yes | 19.10.0 | 9.6 |
 | na_ontap_rest_info                        | No | Yes | 20.5.0 | 9.6 |
 | na_ontap_restit                           | No | Yes | 20.4.0 | 9.6 |
 | na_ontap_security_certificates            | Yes | Yes | 20.7.0 | 9.6 |
@@ -121,11 +121,11 @@ Most ansible modules will have REST support, any modules that will not support R
 | na_ontap_user                             | Yes | Yes | 20.6.0 | 9.6 |
 | na_ontap_user_role                        | Yes | | | |
 | na_ontap_volume                           | Yes | Partial | | 9.6 | Only Some options have rest support
-| na_ontap_volume_autosize                  | Yes | Yes | <todo> | 9.6 |
+| na_ontap_volume_autosize                  | Yes | Yes | 19.10.0 | 9.6 |
 | na_ontap_volume_clone                     | Yes | | | |
 | na_ontap_volume_efficiency                | Yes | Yes  | 21.2.0 | 9.6 |
 | na_ontap_volume_snaplock                  | Yes | | | |
-| na_ontap_vscan                            | Yes | Yes | <todo> | 9.6 |
+| na_ontap_vscan                            | Yes | Yes | 19.10.0 | 9.6 |
 | na_ontap_vscan_on_access_policy           | Yes | | | |
 | na_ontap_vscan_on_demand_task             | Yes | | | |
 | na_ontap_vscan_scanner_pool               | Yes | Yes | <TODo> | 9.6 |
@@ -134,3 +134,4 @@ Most ansible modules will have REST support, any modules that will not support R
 | na_ontap_wait_for_condition               | Yes | | | |
 | na_ontap_wwpn_alias                       | No | Yes | 20.4.0 | 9.6 |
 | na_ontap_zapit                            | Yes | No | | |
+
