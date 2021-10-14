@@ -50,7 +50,7 @@ Most ansible modules will have REST support, any modules that will not support R
 | na_ontap_igroup   | Yes | Partial| 9.9.1 | Only some options have rest support
 | na_ontap_igroup_initiator   | Yes | | |
 | na_ontap_info   | Yes | No | | na_ontap_rest_info for rest|
-| na_ontap_interface   | Yes | Yes | 9.6 | |
+| na_ontap_interface   | Yes | Yes | 9.7 | Requires use_rest: always |
 | na_ontap_ipspace   | Yes | Yes | 9.6 |
 | na_ontap_iscsi   | Yes | | |
 | na_ontap_iscsi_security   | No | Yes | 9.6 |
@@ -75,7 +75,7 @@ Most ansible modules will have REST support, any modules that will not support R
 | na_ontap_net_port   | Yes | | |
 | na_ontap_net_routes   | Yes | Yes | 9.6 |
 | na_ontap_net_subnet   | Yes | | |
-| na_ontap_net_vlan   | Yes | | |
+| na_ontap_net_vlan   | Yes | Yes | 9.8 |
 | na_ontap_nfs   | Yes | | |
 | na_ontap_node   | Yes | Yes | 9.6 |
 | na_ontap_ntfs_dacl   | Yes | | |
