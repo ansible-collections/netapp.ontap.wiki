@@ -120,7 +120,7 @@ Most ansible modules will have REST support, any modules that will not support R
 | na_ontap_unix_user                        | Yes | | | |
 | na_ontap_user                             | Yes | Yes | 20.6.0 | 9.6 |
 | na_ontap_user_role                        | Yes | | | |
-| na_ontap_volume                           | Yes | Partial | | 9.6 | Only Some options have rest support
+| na_ontap_volume                           | Yes | Yes | 21.13.0 | 9.6 | Requires use_rest: always
 | na_ontap_volume_autosize                  | Yes | Yes | 19.10.0 | 9.6 |
 | na_ontap_volume_clone                     | Yes | | | |
 | na_ontap_volume_efficiency                | Yes | Yes  | 21.2.0 | 9.6 |
