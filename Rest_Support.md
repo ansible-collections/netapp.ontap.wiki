@@ -12,7 +12,7 @@ Most ansible modules will have REST support, any modules that will not support R
 | na_ontap_aggregate                        | Yes | | | |
 | na_ontap_autosupport                      | Yes | Yes | 21.5. 0| 9.6 |
 | na_ontap_autosupport_invoke               | Yes | Yes | 21.4.1 | 9.6 |
-| na_ontap_broadcast_domain                 | Yes | | | |
+| na_ontap_broadcast_domain                 | Yes | Yes | 21.15.0 | 9.6 |
 | na_ontap_broadcast_domain_ports           | Yes | | | |
 | na_ontap_cg_snapshot                      | Yes | | | |
 | na_ontap_cifs                             | Yes | | | |
@@ -33,14 +33,14 @@ Most ansible modules will have REST support, any modules that will not support R
 | na_ontap_efficiency_policy                | Yes | | | |
 | na_ontap_export_policy                    | Yes | Yes | 19.10.0 | 9.6 |
 | na_ontap_export_policy_rule               | Yes | | | |
-| na_ontap_fcp                              | Yes | | | |
+| na_ontap_fcp                              | Yes | Yes | 21.14.0 | 9.6 |
 | na_ontap_fdsd                             | No | Yes | 21.8.0 | 9.6 |
 | na_ontap_fdsp                             | No | Yes | 21.8.0 | 9.6 |
 | na_ontap_fdspt                            | No | Yes | 21.8.0 | 9.6 |
 | na_ontap_fdss                             | No | Yes | 21.8.0 | 9.6 |
 | na_ontap_file_directory_policy            | Yes | | | |
 | na_ontap_firewall_policy                  | Yes | | | |
-| na_ontap_firmware_upgrade                 | Yes | | | |
+| na_ontap_firmware_upgrade                 | Yes | Yes | 9.6 | |
 | na_ontap_flexcache                        | Yes | Partial | | 9.9.1 | Only some options have rest support
 | na_ontap_fpolicy_event                    | Yes | Yes | 21.4.0 | 9.6 |
 | na_ontap_fpolicy_ext_engine               | Yes | Yes | 21.4.0 | 9.6 |
@@ -71,8 +71,8 @@ Most ansible modules will have REST support, any modules that will not support R
 | na_ontap_motd                             | Yes | | | |
 | na_ontap_name_service_switch              | Yes | | | |
 | na_ontap_ndmp                             | Yes | Yes | 19.10.0 | 9.6 |
-| na_ontap_net_ifgrp                        | Yes | | | |
-| na_ontap_net_port                         | Yes | | | |
+| na_ontap_net_ifgrp                        | Yes | Yes | 21.14.0 | 9.6 |
+| na_ontap_net_port                         | Yes | Yes | 21.14.0 | 9.6 |
 | na_ontap_net_routes                       | Yes | Yes | 19.10.0 | 9.6 |
 | na_ontap_net_subnet                       | Yes | | | |
 | na_ontap_net_vlan                         | Yes | Yes | 21.13.0 | 9.8 |
@@ -130,7 +130,7 @@ Most ansible modules will have REST support, any modules that will not support R
 | na_ontap_vscan_on_demand_task             | Yes | | | |
 | na_ontap_vscan_scanner_pool               | Yes | Yes | 19.10.0 | 9.6 |
 | na_ontap_vserver_cifs_security            | Yes | | | |
-| na_ontap_vserver_peer                     | Yes | | | |
+| na_ontap_vserver_peer                     | Yes | Yes | 21.14.0 | 9.6 |
 | na_ontap_wait_for_condition               | Yes | | | |
 | na_ontap_wwpn_alias                       | No | Yes | 20.4.0 | 9.6 |
 | na_ontap_zapit                            | Yes | No | | |
