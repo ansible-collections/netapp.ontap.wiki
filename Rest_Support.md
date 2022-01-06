@@ -32,7 +32,7 @@ Most ansible modules will have REST support, any modules that will not support R
 | na_ontap_domain_tunnel                    | No | Yes | 21.3.0 | 9.7 | | 
 | na_ontap_efficiency_policy                | Yes | | | |
 | na_ontap_export_policy                    | Yes | Yes | 19.10.0 | 9.6 |
-| na_ontap_export_policy_rule               | Yes | | | |
+| na_ontap_export_policy_rule               | Yes | Yes | 21.15.0 | 9.6 |
 | na_ontap_fcp                              | Yes | Yes | 21.14.0 | 9.6 |
 | na_ontap_fdsd                             | No | Yes | 21.8.0 | 9.6 |
 | na_ontap_fdsp                             | No | Yes | 21.8.0 | 9.6 |
