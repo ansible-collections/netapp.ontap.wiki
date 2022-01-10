@@ -58,7 +58,7 @@ Most ansible modules will have REST support, any modules that will not support R
 | na_ontap_kerberos_realm                   | Yes | | | |
 | na_ontap_ldap                             | Yes | | | |
 | na_ontap_ldap_client                      | Yes | | | |
-| na_ontap_license                          | Yes | | | |
+| na_ontap_license                          | Yes | Yes | 21.15.0 | 9.6 |
 | na_ontap_log_forward                      | Yes | Yes | 21.2.0 | 9.6 |
 | na_ontap_login_messages                   | Yes | Yes | 21.1.0 | 9.6 |
 | na_ontap_lun                              | Yes | Partial | | 9.8 | Only Some options have rest support
@@ -75,7 +75,7 @@ Most ansible modules will have REST support, any modules that will not support R
 | na_ontap_net_port                         | Yes | Yes | 21.14.0 | 9.6 |
 | na_ontap_net_routes                       | Yes | Yes | 19.10.0 | 9.6 |
 | na_ontap_net_subnet                       | Yes | | | |
-| na_ontap_net_vlan                         | Yes | Yes | 21.13.0 | 9.8 |
+| na_ontap_net_vlan                         | Yes | Yes | 21.13.0 | 9.6 |
 | na_ontap_nfs                              | Yes | | | |
 | na_ontap_node                             | Yes | Yes | 21.3.0 | 9.6 |
 | na_ontap_ntfs_dacl                        | Yes | | | |
