@@ -20,7 +20,7 @@ Most ansible modules will have REST support, any modules that will not support R
 | na_ontap_cifs_local_group_member          | Yes | Yes | 21.2.0 | 9.6 |
 | na_ontap_cifs_local_user_modify           | Yes| Yes | 21.4.0 | 9.6 |
 | na_ontap_cifs_local_user_set_password     | Yes | | | |
-| na_ontap_cifs_server                      | Yes | | | |
+| na_ontap_cifs_server                      | Yes | Yes | 21.16.0 | 9.6 |
 | na_ontap_cluster                          | Yes | Yes | 21.12.0 | 9.6 |
 | na_ontap_cluster_ha                       | Yes | | | |
 | na_ontap_cluster_peer                     | Yes | | | |
