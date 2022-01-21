@@ -1,4 +1,4 @@
 Welcome to the netapp.ontap wiki!
 
-* [Using the ONTAP collection](NetApp ONTAP Ansible Collection)
-* [Rest_Support](Rest_Support)
+* [Using the ONTAP collection](NetApp_ONTAP_Ansible_Collection)
+* [Rest Support](Rest_Support)
