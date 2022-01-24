@@ -86,7 +86,7 @@ Most ansible modules will have REST support, any modules that will not support R
 | na_ontap_nvme_subsystem                   | Yes | | | |
 | na_ontap_object_store                     | Yes | Yes |19.10.0| 9.6 |
 | na_ontap_partitions                       | No | Yes | 21.8.0 | 9.6 |
-| na_ontap_ports                            | Yes | | | |
+| na_ontap_ports                            | Yes | Yes | 21.16.0 | 9.6 | Adding/removing ports in portset requires ONTAP 9.9 in REST.
 | na_ontap_portset                          | Yes | | | |
 | na_ontap_publickey                        | No | Yes | 21.7.0 | 9.7 |
 | na_ontap_qos_adaptive_policy_group        | Yes | | | |
