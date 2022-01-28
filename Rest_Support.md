@@ -9,11 +9,11 @@ Most ansible modules will have REST support, any modules that will not support R
  Module | Zapi Support | Rest Support | Ansible Version added | Minimum ONTAP version for Rest |  Note |
 | ----------- | ----------- |  ----------- | ----------- |----------- | ----------- |
 | na_ontap_active_directory                 | Yes | | | |
-| na_ontap_aggregate                        | Yes | | | |
-| na_ontap_autosupport                      | Yes | Yes | 21.5. 0| 9.6 |
+| na_ontap_aggregate                        | Yes | Yes | 21.16.0 | 9.6 |
+| na_ontap_autosupport                      | Yes | Yes | 21.5.0 | 9.6 |
 | na_ontap_autosupport_invoke               | Yes | Yes | 21.4.1 | 9.6 |
 | na_ontap_broadcast_domain                 | Yes | Yes | 21.15.0 | 9.6 |
-| na_ontap_broadcast_domain_ports           | Yes | | | |
+| na_ontap_broadcast_domain_ports           | Yes | No | | | Deprecated, use na_ontap_ports |
 | na_ontap_cg_snapshot                      | Yes | | | |
 | na_ontap_cifs                             | Yes | | | |
 | na_ontap_cifs_acl                         | Yes | | | |
@@ -24,7 +24,7 @@ Most ansible modules will have REST support, any modules that will not support R
 | na_ontap_cluster                          | Yes | Yes | 21.12.0 | 9.6 |
 | na_ontap_cluster_ha                       | Yes | | | |
 | na_ontap_cluster_peer                     | Yes | | | |
-| na_ontap_command                          | Yes | No | | | requires console access and cluster admin permissions
+| na_ontap_command                          | Yes | No | | | requires console access and cluster admin permissions |
 | na_ontap_debug                            | Yes | Yes | 21.1.0 | 9.6 | This module check for common error and connection issues |
 | na_ontap_disk_options                     | No | Yes | 21.4.0 | 9.6 | | 
 | na_ontap_disks                            | Yes | Yes | 21.7.0 | 9.6 |
@@ -49,7 +49,7 @@ Most ansible modules will have REST support, any modules that will not support R
 | na_ontap_fpolicy_status                   | Yes | Yes | 21.4.0 | 9.6 |
 | na_ontap_igroup                           | Yes | Partial| | 9.9.1 | Only some options have rest support
 | na_ontap_igroup_initiator                 | Yes | | | |
-| na_ontap_info                             | Yes | No | | | na_ontap_rest_info for rest|
+| na_ontap_info                             | Yes | No | | | na_ontap_rest_info for rest |
 | na_ontap_interface                        | Yes | Yes | 21.13.0 | 9.7 | Requires use_rest: always |
 | na_ontap_ipspace                          | Yes | Yes | 19.10.0 | 9.6 |
 | na_ontap_iscsi                            | Yes | | | |
