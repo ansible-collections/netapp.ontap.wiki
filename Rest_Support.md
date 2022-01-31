@@ -15,7 +15,7 @@ Most ansible modules will have REST support, any modules that will not support R
 | na_ontap_broadcast_domain                 | Yes | Yes | 21.15.0 | 9.6 |
 | na_ontap_broadcast_domain_ports           | Yes | No | | | Deprecated, use na_ontap_ports |
 | na_ontap_cg_snapshot                      | Yes | | | |
-| na_ontap_cifs                             | Yes | | | |
+| na_ontap_cifs                             | Yes | Yes | 21.16.0 | 9.6 |
 | na_ontap_cifs_acl                         | Yes | | | |
 | na_ontap_cifs_local_group_member          | Yes | Yes | 21.2.0 | 9.6 |
 | na_ontap_cifs_local_user_modify           | Yes| Yes | 21.4.0 | 9.6 |
