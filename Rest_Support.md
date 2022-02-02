@@ -8,14 +8,14 @@ Most ansible modules will have REST support, any modules that will not support R
 
  Module | Zapi Support | Rest Support | Ansible Version added | Minimum ONTAP version for Rest |  Note |
 | ----------- | ----------- |  ----------- | ----------- |----------- | ----------- |
-| na_ontap_active_directory                 | Yes | | | |
+| na_ontap_active_directory                 | Yes | No | | | No REST equivalent |
 | na_ontap_aggregate                        | Yes | Yes | 21.16.0 | 9.6 |
 | na_ontap_autosupport                      | Yes | Yes | 21.5.0 | 9.6 |
 | na_ontap_autosupport_invoke               | Yes | Yes | 21.4.1 | 9.6 |
 | na_ontap_broadcast_domain                 | Yes | Yes | 21.15.0 | 9.6 |
 | na_ontap_broadcast_domain_ports           | Yes | No | | | Deprecated, use na_ontap_ports |
-| na_ontap_cg_snapshot                      | Yes | | | |
-| na_ontap_cifs                             | Yes | Yes | 21.16.0 | 9.6 |
+| na_ontap_cg_snapshot                      | Yes | No | | | No REST equivalent |
+| na_ontap_cifs                             | Yes | Yes | 21.17.0 | 9.6 |
 | na_ontap_cifs_acl                         | Yes | | | |
 | na_ontap_cifs_local_group_member          | Yes | Yes | 21.2.0 | 9.6 |
 | na_ontap_cifs_local_user_modify           | Yes| Yes | 21.4.0 | 9.6 |
@@ -24,7 +24,7 @@ Most ansible modules will have REST support, any modules that will not support R
 | na_ontap_cluster                          | Yes | Yes | 21.12.0 | 9.6 |
 | na_ontap_cluster_ha                       | Yes | | | |
 | na_ontap_cluster_peer                     | Yes | | | |
-| na_ontap_command                          | Yes | No | | | requires console access and cluster admin permissions |
+| na_ontap_command                          | Yes | No | | | ZAPI only, requires console access and cluster admin permissions |
 | na_ontap_debug                            | Yes | Yes | 21.1.0 | 9.6 | This module check for common error and connection issues |
 | na_ontap_disk_options                     | No | Yes | 21.4.0 | 9.6 | | 
 | na_ontap_disks                            | Yes | Yes | 21.7.0 | 9.6 |
@@ -49,7 +49,7 @@ Most ansible modules will have REST support, any modules that will not support R
 | na_ontap_fpolicy_status                   | Yes | Yes | 21.4.0 | 9.6 |
 | na_ontap_igroup                           | Yes | Partial| | 9.9.1 | Only some options have rest support
 | na_ontap_igroup_initiator                 | Yes | | | |
-| na_ontap_info                             | Yes | No | | | na_ontap_rest_info for rest |
+| na_ontap_info                             | Yes | No | | | ZAPI only, use na_ontap_rest_info for rest |
 | na_ontap_interface                        | Yes | Yes | 21.13.0 | 9.7 | Requires use_rest: always |
 | na_ontap_ipspace                          | Yes | Yes | 19.10.0 | 9.6 |
 | na_ontap_iscsi                            | Yes | | | |
@@ -68,13 +68,13 @@ Most ansible modules will have REST support, any modules that will not support R
 | na_ontap_mcc_mediator                     | No | Yes | 20.9.0 | 9.8 |
 | na_ontap_metrocluster                     | No | Yes | 20.9.0 | 9.8 |
 | na_ontap_metrocluster_dr_group            | No | Yes | 20.11.0 | 9.8 |
-| na_ontap_motd                             | Yes | | | |
+| na_ontap_motd                             | Yes | No | | | Module is deprecated. Use the na_ontap_login_messages module |
 | na_ontap_name_service_switch              | Yes | | | |
 | na_ontap_ndmp                             | Yes | Yes | 19.10.0 | 9.6 |
 | na_ontap_net_ifgrp                        | Yes | Yes | 21.14.0 | 9.6 |
 | na_ontap_net_port                         | Yes | Yes | 21.14.0 | 9.6 |
 | na_ontap_net_routes                       | Yes | Yes | 19.10.0 | 9.6 |
-| na_ontap_net_subnet                       | Yes | | | |
+| na_ontap_net_subnet                       | Yes | No | | | No REST equivalent |
 | na_ontap_net_vlan                         | Yes | Yes | 21.13.0 | 9.6 |
 | na_ontap_nfs                              | Yes | | | |
 | na_ontap_node                             | Yes | Yes | 21.3.0 | 9.6 |
@@ -105,7 +105,7 @@ Most ansible modules will have REST support, any modules that will not support R
 | na_ontap_snaplock_clock                   | Yes | Yes | 21.4.0 | 9.6 |
 | na_ontap_snapmirror                       | Yes | | | |
 | na_ontap_snapmirror_policy                | Yes | Yes | 20.3.0 | 9.6 |
-| na_ontap_snapshot                         | Yes | Partial | | 9.6 | Only Some options have rest support
+| na_ontap_snapshot                         | Yes | Partial | | 9.6 | Only Some options have rest support |
 | na_ontap_snapshot_policy                  | Yes | | | |
 | na_ontap_snmp                             | Yes | Yes | 21.9.0 | 9.6 |
 | na_ontap_snmp_traphosts                   | No | Yes | 20.4.0 | 9.6 |
@@ -120,7 +120,7 @@ Most ansible modules will have REST support, any modules that will not support R
 | na_ontap_unix_user                        | Yes | | | |
 | na_ontap_user                             | Yes | Yes | 20.6.0 | 9.6 |
 | na_ontap_user_role                        | Yes | | | |
-| na_ontap_volume                           | Yes | Yes | 21.14.0 | 9.6 | Requires use_rest: always
+| na_ontap_volume                           | Yes | Yes | 21.14.0 | 9.6 | Requires use_rest: always |
 | na_ontap_volume_autosize                  | Yes | Yes | 19.10.0 | 9.6 |
 | na_ontap_volume_clone                     | Yes | Yes | 21.16.0 | 9.6 |
 | na_ontap_volume_efficiency                | Yes | Yes  | 21.2.0 | 9.6 |
@@ -133,5 +133,5 @@ Most ansible modules will have REST support, any modules that will not support R
 | na_ontap_vserver_peer                     | Yes | Yes | 21.14.0 | 9.6 |
 | na_ontap_wait_for_condition               | Yes | | | |
 | na_ontap_wwpn_alias                       | No | Yes | 20.4.0 | 9.6 |
-| na_ontap_zapit                            | Yes | No | | |
+| na_ontap_zapit                            | Yes | No | | | ZAPI only.  See na_ontap_restit |
 
