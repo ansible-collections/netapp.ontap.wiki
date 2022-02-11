@@ -76,7 +76,7 @@ Most ansible modules will have REST support, any modules that will not support R
 | na_ontap_net_routes                       | Yes | Yes | 19.10.0 | 9.6 |
 | na_ontap_net_subnet                       | Yes | No | | | No REST equivalent |
 | na_ontap_net_vlan                         | Yes | Yes | 21.13.0 | 9.6 |
-| na_ontap_nfs                              | Yes | | | |
+| na_ontap_nfs                              | Yes | Yes | 21.17.0 | 9.6 |
 | na_ontap_node                             | Yes | Yes | 21.3.0 | 9.6 |
 | na_ontap_ntfs_dacl                        | Yes | | | |
 | na_ontap_ntfs_sd                          | Yes | | | |
