@@ -63,7 +63,7 @@ Most ansible modules will have REST support, any modules that will not support R
 | na_ontap_login_messages                   | Yes | Yes | 21.1.0 | 9.6 |
 | na_ontap_lun                              | Yes | Partial | | 9.8 | Only Some options have rest support
 | na_ontap_lun_copy                         | Yes | | | |
-| na_ontap_lun_map                          | Yes | | | |
+| na_ontap_lun_map                          | Yes | Yes | 21.17.0 | 9.6 |
 | na_ontap_lun_map_reporting_nodes          | Yes | | | |
 | na_ontap_mcc_mediator                     | No | Yes | 20.9.0 | 9.8 |
 | na_ontap_metrocluster                     | No | Yes | 20.9.0 | 9.8 |
