@@ -23,7 +23,7 @@ Most ansible modules will have REST support, any modules that will not support R
 | na_ontap_cifs_server                      | Yes | Yes | 21.16.0 | 9.6 |
 | na_ontap_cluster                          | Yes | Yes | 21.12.0 | 9.6 |
 | na_ontap_cluster_ha                       | Yes | | | |
-| na_ontap_cluster_peer                     | Yes | | | |
+| na_ontap_cluster_peer                     | Yes | Yes | 21.17.0 | 9.6 |
 | na_ontap_command                          | Yes | No | | | ZAPI only, requires console access and cluster admin permissions |
 | na_ontap_debug                            | Yes | Yes | 21.1.0 | 9.6 | This module check for common error and connection issues |
 | na_ontap_disk_options                     | No | Yes | 21.4.0 | 9.6 | | 
