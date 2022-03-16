@@ -105,7 +105,7 @@ Most ansible modules will have REST support, any modules that will not support R
 | na_ontap_snaplock_clock                   | Yes | Yes | 21.4.0 | 9.6 |
 | na_ontap_snapmirror                       | Yes | | | |
 | na_ontap_snapmirror_policy                | Yes | Yes | 20.3.0 | 9.6 |
-| na_ontap_snapshot                         | Yes | Partial | | 9.6 | Only Some options have rest support |
+| na_ontap_snapshot                         | Yes | Yes | | 9.6 | Only Some options have rest support |
 | na_ontap_snapshot_policy                  | Yes | | | |
 | na_ontap_snmp                             | Yes | Yes | 21.9.0 | 9.6 |
 | na_ontap_snmp_traphosts                   | No | Yes | 20.4.0 | 9.6 |
@@ -124,7 +124,7 @@ Most ansible modules will have REST support, any modules that will not support R
 | na_ontap_volume_autosize                  | Yes | Yes | 19.10.0 | 9.6 |
 | na_ontap_volume_clone                     | Yes | Yes | 21.16.0 | 9.6 |
 | na_ontap_volume_efficiency                | Yes | Yes  | 21.2.0 | 9.6 |
-| na_ontap_volume_snaplock                  | Yes | | | |
+| na_ontap_volume_snaplock                  | Yes | No | | | na_ontap_volume supports SnapLock options for REST.
 | na_ontap_vscan                            | Yes | Yes | 19.10.0 | 9.6 |
 | na_ontap_vscan_on_access_policy           | Yes | | | |
 | na_ontap_vscan_on_demand_task             | Yes | | | |
