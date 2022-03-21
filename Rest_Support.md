@@ -30,7 +30,7 @@ Most ansible modules will have REST support, any modules that will not support R
 | na_ontap_disks                            | Yes | Yes | 21.7.0 | 9.6 |
 | na_ontap_dns                              | Yes | Yes | 20.1.0 | 9.6 |
 | na_ontap_domain_tunnel                    | No | Yes | 21.3.0 | 9.7 | | 
-| na_ontap_efficiency_policy                | Yes | | | |
+| na_ontap_efficiency_policy                | Yes | Yes | 21.18.0 | 9.8 |
 | na_ontap_export_policy                    | Yes | Yes | 19.10.0 | 9.6 |
 | na_ontap_export_policy_rule               | Yes | Yes | 21.15.0 | 9.6 |
 | na_ontap_fcp                              | Yes | Yes | 21.14.0 | 9.6 |
@@ -61,7 +61,7 @@ Most ansible modules will have REST support, any modules that will not support R
 | na_ontap_license                          | Yes | Yes | 21.15.0 | 9.6 |
 | na_ontap_log_forward                      | Yes | Yes | 21.2.0 | 9.6 |
 | na_ontap_login_messages                   | Yes | Yes | 21.1.0 | 9.6 |
-| na_ontap_lun                              | Yes | Partial | | 9.8 | Only Some options have rest support
+| na_ontap_lun                              | Yes | Yes | 21.18.0 | 9.6 | san_application_template requires 9.7, space_allocation requires 9.10
 | na_ontap_lun_copy                         | Yes | | | |
 | na_ontap_lun_map                          | Yes | Yes | 21.17.0 | 9.6 |
 | na_ontap_lun_map_reporting_nodes          | Yes | | | |
@@ -103,7 +103,7 @@ Most ansible modules will have REST support, any modules that will not support R
 | na_ontap_service_policy                   | No | Yes | 21.7.0 | 9.8 |
 | na_ontap_service_processor_network        | Yes | | | |
 | na_ontap_snaplock_clock                   | Yes | Yes | 21.4.0 | 9.6 |
-| na_ontap_snapmirror                       | Yes | | | |
+| na_ontap_snapmirror                       | Yes | Yes | 21.15.0 | 9.6 | create_destination, source_cluster, destination_cluster, require ONTAP 9.7 in REST
 | na_ontap_snapmirror_policy                | Yes | Yes | 20.3.0 | 9.6 |
 | na_ontap_snapshot                         | Yes | Yes | | 9.6 | Only Some options have rest support |
 | na_ontap_snapshot_policy                  | Yes | | | |
