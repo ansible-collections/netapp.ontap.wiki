@@ -39,7 +39,7 @@ Most ansible modules will have REST support, any modules that will not support R
 | na_ontap_fdspt                            | No | Yes | 21.8.0 | 9.6 |
 | na_ontap_fdss                             | No | Yes | 21.8.0 | 9.6 |
 | na_ontap_file_directory_policy            | Yes | | | |
-| na_ontap_firewall_policy                  | Yes | | | |
+| na_ontap_firewall_policy                  | Yes | No | | | No REST equivalent, use na_ontap_service_policy module.
 | na_ontap_firmware_upgrade                 | Yes | Yes | 21.15.0 | 9.6 |
 | na_ontap_flexcache                        | Yes | Partial | | 9.9.1 | Only some options have rest support
 | na_ontap_fpolicy_event                    | Yes | Yes | 21.4.0 | 9.6 |
@@ -52,7 +52,7 @@ Most ansible modules will have REST support, any modules that will not support R
 | na_ontap_info                             | Yes | No | | | ZAPI only, use na_ontap_rest_info for rest |
 | na_ontap_interface                        | Yes | Yes | 21.13.0 | 9.7 | Requires use_rest: always |
 | na_ontap_ipspace                          | Yes | Yes | 19.10.0 | 9.6 |
-| na_ontap_iscsi                            | Yes | | | |
+| na_ontap_iscsi                            | Yes | Yes | 21.19.0 | 9.6 |
 | na_ontap_iscsi_security                   | No | Yes | 19.10.0| 9.6 |
 | na_ontap_job_schedule                     | Yes | Yes | 19.10.0 | 9.6 |
 | na_ontap_kerberos_realm                   | Yes | | | |
@@ -105,8 +105,8 @@ Most ansible modules will have REST support, any modules that will not support R
 | na_ontap_snaplock_clock                   | Yes | Yes | 21.4.0 | 9.6 |
 | na_ontap_snapmirror                       | Yes | Yes | 21.15.0 | 9.6 | create_destination, source_cluster, destination_cluster, require ONTAP 9.7 in REST
 | na_ontap_snapmirror_policy                | Yes | Yes | 20.3.0 | 9.6 |
-| na_ontap_snapshot                         | Yes | Yes | | 9.6 | Only Some options have rest support |
-| na_ontap_snapshot_policy                  | Yes | | | |
+| na_ontap_snapshot                         | Yes | Partial | | 9.6 | Only Some options have rest support |
+| na_ontap_snapshot_policy                  | Yes | Yes | 21.18.0 | 9.6 | add, modify and schedule snapshot schedule requires ONTAP 9.8 in REST.
 | na_ontap_snmp                             | Yes | Yes | 21.9.0 | 9.6 |
 | na_ontap_snmp_traphosts                   | No | Yes | 20.4.0 | 9.6 |
 | na_ontap_software_update                  | Yes | | | |
