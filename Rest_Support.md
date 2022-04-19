@@ -48,7 +48,7 @@ Most ansible modules will have REST support, any modules that will not support R
 | na_ontap_fpolicy_scope                    | Yes | Yes | 21.4.0 | 9.6 |
 | na_ontap_fpolicy_status                   | Yes | Yes | 21.4.0 | 9.6 |
 | na_ontap_igroup                           | Yes | Partial| | 9.9.1 | Only some options have rest support
-| na_ontap_igroup_initiator                 | Yes | | | |
+| na_ontap_igroup_initiator                 | Yes | Yes | 21.19.0 | 9.6 |
 | na_ontap_info                             | Yes | No | | | ZAPI only, use na_ontap_rest_info for rest |
 | na_ontap_interface                        | Yes | Yes | 21.13.0 | 9.7 | Requires use_rest: always |
 | na_ontap_ipspace                          | Yes | Yes | 19.10.0 | 9.6 |
