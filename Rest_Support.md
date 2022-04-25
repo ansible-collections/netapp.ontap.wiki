@@ -89,7 +89,7 @@ Most ansible modules will have REST support, any modules that will not support R
 | na_ontap_ports                            | Yes | Yes | 21.16.0 | 9.6 | Adding/removing ports in portset requires ONTAP 9.9 in REST.
 | na_ontap_portset                          | Yes | | | |
 | na_ontap_publickey                        | No | Yes | 21.7.0 | 9.7 |
-| na_ontap_qos_adaptive_policy_group        | Yes | | | |
+| na_ontap_qos_adaptive_policy_group        | Yes | No | | | Deprecated, use netapp.ontap.na_ontap_qos_policy_group.
 | na_ontap_qos_policy_group                 | Yes | Yes | 21.19.0 | 9.6 |
 | na_ontap_qtree                            | Yes | Yes | 19.10.0 | 9.6 |
 | na_ontap_quota_policy                     | Yes | | | |
