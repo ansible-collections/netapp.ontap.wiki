@@ -81,6 +81,7 @@ Most ansible modules will have REST support, any modules that will not support R
 | na_ontap_ntfs_dacl                    | Yes          |              |                       |                                |                                                                                    |
 | na_ontap_ntfs_sd                      | Yes          |              |                       |                                |                                                                                    |
 | na_ontap_ntp                          | Yes          | Yes          | 21.11.0               | 9.6                            |                                                                                    |
+| na_ontap_ntp_key                      | No           | Yes          | 21.21.0               | 9.7                            |
 | na_ontap_nvme                         | Yes          | Yes          | 21.19.0               | 9.6                            |                                                                                    |
 | na_ontap_nvme_namespace               | Yes          | Yes          | 21.20.0               | 9.6                            |                                                                                    |
 | na_ontap_nvme_subsystem               | Yes          | Yes          | 21.20.0               | 9.6                            |                                                                                    |
