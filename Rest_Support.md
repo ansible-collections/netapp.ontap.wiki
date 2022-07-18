@@ -57,7 +57,7 @@ Most ansible modules will have REST support, any modules that will not support R
 | na_ontap_job_schedule                 | Yes          | Yes          | 19.10.0               | 9.6                            |                                                                                    |
 | na_ontap_kerberos_realm               | Yes          |              |                       |                                |                                                                                    |
 | na_ontap_ldap                         | Yes          |              |                       |                                |                                                                                    |
-| na_ontap_ldap_client                  | Yes          |              |                       |                                |                                                                                    |
+| na_ontap_ldap_client                  | Yes          | Yes          | 21.22.0               | 9.6                            |                                                                                    |
 | na_ontap_license                      | Yes          | Yes          | 21.15.0               | 9.6                            |                                                                                    |
 | na_ontap_log_forward                  | Yes          | Yes          | 21.2.0                | 9.6                            |                                                                                    |
 | na_ontap_login_messages               | Yes          | Yes          | 21.1.0                | 9.6                            |                                                                                    |
@@ -137,7 +137,7 @@ Most ansible modules will have REST support, any modules that will not support R
 | na_ontap_vscan_scanner_pool           | Yes          | Yes          | 19.10.0               | 9.6                            |                                                                                    |
 | na_ontap_vserver_cifs_security        | Yes          | No           |                       |                                | ZAPI only, use na_ontap_cifs_server for REST.                                      |
 | na_ontap_vserver_peer                 | Yes          | Yes          | 21.14.0               | 9.6                            |                                                                                    |
-| na_ontap_wait_for_condition           | Yes          |              |                       |                                |                                                                                    |
+| na_ontap_wait_for_condition           | Yes          | Yes          | 21.22.0               | 9.6                            |                                                                                    |
 | na_ontap_wwpn_alias                   | No           | Yes          | 20.4.0                | 9.6                            |                                                                                    |
 | na_ontap_zapit                        | Yes          | No           |                       |                                | ZAPI only.  See na_ontap_restit                                                    |
 
