@@ -12,24 +12,26 @@ Another options is to trace API calls.  Add the following in a task:
         trace_apis: true
 ```
 
-You may also trace http headers with:
+You may also trace HTTP headers with:
 ```
       feature_flags:
         trace_apis: true
         trace_headers: true
 ```
 
+⚠️ Tracing HTTP headers may expose secrets (eg when using basic authentication).  It also adds a lot of verbosity which is generally not needed.
 
-Starting with Ansible 2.12, you could also add it under module_defaults.  This will trace all tasks.  Depending on what you are looking for, it may be more efficient to enable trace on a single task.
+  
+
+Starting with Ansible 2.12, you could also add enable tracing under module_defaults.  This will trace all tasks.  Depending on what you are looking for, it may be more efficient to enable trace on a single task.
 ```
   module_defaults:
     group/netapp.ontap.netapp_ontap:
       feature_flags:
         trace_apis: true
-        trace_headers: true
 ```
 
-This writes a trace of ZAPI and REST calls into a /tmp/ontap_apis.log file.
+This writes a trace of ZAPI and REST calls into a **/tmp/ontap_apis.log** file.  
 
 ### Examples
 
