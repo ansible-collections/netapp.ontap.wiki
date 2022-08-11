@@ -1,1 +1,1 @@
-Need Help? Join [Netapp.Io Slack](https://netapppub.slack.com/archives/C2LUVV33R) Channel #configurationmgmt
+Need Help? Join [Netapp.Io Discord](https://discord.gg/NetApp) Channel #ansible
