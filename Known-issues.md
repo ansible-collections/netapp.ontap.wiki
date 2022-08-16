@@ -1,6 +1,6 @@
-## custom vsadmin REST role cannot read version - User is not authorized
+## custom vsadmin REST role cannot read version - not authorized for that command
 
-This is an ONTAP issue, with 9.11.1 or earlier versions.  When creating a custom vsadmin role, it is not possible to give readonly access to /api/cluster.   This prevents some of our modules to fetch the ONTAP version and the module fails with `User is not authorized`.
+This is an ONTAP issue, with 9.11.1 or earlier versions.  When creating a custom vsadmin role, it is not possible to give readonly access to /api/cluster.   This prevents some of our modules to fetch the ONTAP version and the module fails with `not authorized for that command`.
 
 You can see that the default vsadmin role has readonly access to /api/cluster.  But this option in not available for custom roles.
 
