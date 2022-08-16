@@ -27,3 +27,9 @@ This can be bypassed for some modules by forcing REST with `use_rest: always`.  
 A work-around is too use the builtin `vsadmin` role.
 
 We are adding a new option in 21.23.0 to allow to force the version and accept customized REST roles.
+
+## not authorized for that command  vs  User is not authorized.
+
+`User is not authorized.` indicates an authentication issue, wrong username or password, or for a vsadmin type user, not accessing the SVM on the correct IP interface.
+
+`not authorized for that command` indicates a permission issue when using a REST role.
