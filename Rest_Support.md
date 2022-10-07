@@ -1,10 +1,45 @@
-This page list which ONTAP Api the Ansible modules currently support. 
+This page list which ONTAP API the Ansible modules currently support. 
 Most ansible modules will have REST support, any modules that will not support Rest will be called out below.
 
-###Notes
+As of 21.24.0 (published Oct 5th, 2022), REST support reached parity with ZAPI support in the ONTAP Ansible Collection.
+There are actually new features that are only supported in REST and not ZAPI, so REST is now a superset of ZAPI.
+
+### Notes
 1. even if REST support is added, some options that were available with ZAPI may not be supported in REST.
-2. new options may be added in REST, but not in ZAPI.
+2. new features and options may be added in REST, but not in ZAPI.
 3. `na_ontap_rest_cli` and `na_ontap_rest_info` should be used in preference to `na_ontap_command` and `na_ontap_info`, but the output formats are different.
+
+### Deprecation warning
+The 2022-Q4 ONTAP release will be the last ONTAP version to support ONTAPI (ZAPI). Future versions of ONTAP will only support REST. 
+This change will effect the modules listed below.
+
+### Replaced Modules
+These are modules user will need to migrate from their playbook to use the REST version of the module. Do note because REST
+return values differently than ZAPI you will need to update your playbooks to work with the new module.
+
+| ZAPI Only Modules                     | REST modules                  |
+|---------------------------------------|-------------------------------|
+| na_ontap_broadcast_domain_ports       | na_ontap_ports                |
+| na_ontap_command                      | na_ontap_rest_cli             |
+| na_ontap_firewall_policy              | na_ontap_service_policy       |
+| na_ontap_info                         | na_ontap_rest_info            |
+| na_ontap_ldap                         | na_ontap_ldap_client          |
+| na_ontap_motd                         | na_ontap_login_messages       |
+| na_ontap_qos_adaptive_policy_group    | na_ontap_qos_policy_group     |
+| na_ontap_volume_snaplock              | na_ontap_volume               |
+| na_ontap_vserver_cifs_security        | na_ontap_cifs_server          |
+| na_ontap_zapit                        | na_ontap_restit               |
+|---------------------------------------|-------------------------------|
+
+### Deprecated Modules
+The following modules do not have REST equivalent APIs. They will stop working on any ONTAP release after the CY22-Q4 release.
+  - na_ontap_active_directory
+  - na_ontap_cg_snapshot
+  - na_ontap_file_directory_policy
+  - na_ontap_svm_options
+  - na_ontap_quota_policy
+
+## Modules status
 
 | Module                                | Zapi Support | Rest Support | Ansible Version added | Minimum ONTAP version for Rest | Note                                                                               |
 |---------------------------------------|--------------|--------------|-----------------------|--------------------------------|------------------------------------------------------------------------------------|
@@ -40,6 +75,7 @@ Most ansible modules will have REST support, any modules that will not support R
 | na_ontap_fdspt                        | No           | Yes          | 21.8.0                | 9.6                            |                                                                                    |
 | na_ontap_fdss                         | No           | Yes          | 21.8.0                | 9.6                            |                                                                                    |
 | na_ontap_file_directory_policy        | Yes          | No           |                       |                                | No REST equivalent                                                                 |
+| na_ontap_file_security_permissions    | No           | Yes          | 22.0.0                | 9.9.1                          | REST only (9.10.1 for SLAG)                                                        |
 | na_ontap_firewall_policy              | Yes          | No           |                       |                                | No REST equivalent, use na_ontap_service_policy module.                            |
 | na_ontap_firmware_upgrade             | Yes          | Yes          | 21.15.0               | 9.6                            |                                                                                    |
 | na_ontap_flexcache                    | Yes          | Yes          | 21.3.0                | 9.6                            |                                                                                    |
