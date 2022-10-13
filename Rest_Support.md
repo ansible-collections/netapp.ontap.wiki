@@ -29,7 +29,6 @@ return values differently than ZAPI you will need to update your playbooks to wo
 | na_ontap_volume_snaplock              | na_ontap_volume               |
 | na_ontap_vserver_cifs_security        | na_ontap_cifs_server          |
 | na_ontap_zapit                        | na_ontap_restit               |
-|---------------------------------------|-------------------------------|
 
 ### Deprecated Modules
 The following modules do not have REST equivalent APIs. They will stop working on any ONTAP release after the CY22-Q4 release.
@@ -106,6 +105,7 @@ The following modules do not have REST equivalent APIs. They will stop working o
 | na_ontap_metrocluster                 | No           | Yes          | 20.9.0                | 9.8                            |                                                                                    |
 | na_ontap_metrocluster_dr_group        | No           | Yes          | 20.11.0               | 9.8                            |                                                                                    |
 | na_ontap_motd                         | Yes          | No           |                       |                                | Module is deprecated. Use the na_ontap_login_messages module                       |
+| na_ontap_name_mappings                | No           | Yes          | 22.0.0                | 9.6                            | new_index option support is from 9.7, this module is REST only.                    |
 | na_ontap_name_service_switch          | Yes          | Yes          | 21.22.0               | 9.6                            | Deleting name service switch not supported in REST.                                |
 | na_ontap_ndmp                         | Yes          | Yes          | 19.10.0               | 9.6                            |                                                                                    |
 | na_ontap_net_ifgrp                    | Yes          | Yes          | 21.14.0               | 9.6                            |                                                                                    |
