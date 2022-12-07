@@ -32,7 +32,6 @@ return values differently than ZAPI you will need to update your playbooks to wo
 
 ### Deprecated Modules
 The following modules do not have REST equivalent APIs. They will stop working on any ONTAP release after the CY22-Q4 release.
-  - na_ontap_active_directory
   - na_ontap_cg_snapshot
   - na_ontap_file_directory_policy
   - na_ontap_svm_options
@@ -42,7 +41,7 @@ The following modules do not have REST equivalent APIs. They will stop working o
 
 | Module                                | Zapi Support | Rest Support | Ansible Version added | Minimum ONTAP version for Rest | Note                                                                               |
 |---------------------------------------|--------------|--------------|-----------------------|--------------------------------|------------------------------------------------------------------------------------|
-| na_ontap_active_directory             | Yes          | No           |                       |                                | No REST equivalent                                                                 |
+| na_ontap_active_directory             | Yes          | Yes          | 22.2.0                | 9.12.1                         |                                                                                    |
 | na_ontap_aggregate                    | Yes          | Yes          | 21.16.0               | 9.6                            |                                                                                    |
 | na_ontap_autosupport                  | Yes          | Yes          | 21.5.0                | 9.6                            |                                                                                    |
 | na_ontap_autosupport_invoke           | Yes          | Yes          | 21.4.1                | 9.6                            |                                                                                    |
