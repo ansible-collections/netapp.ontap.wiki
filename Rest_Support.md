@@ -42,6 +42,8 @@ The following modules do not have REST equivalent APIs. They will stop working o
 | Module                                | Zapi Support | Rest Support | Ansible Version added | Minimum ONTAP version for Rest | Note                                                                               |
 |---------------------------------------|--------------|--------------|-----------------------|--------------------------------|------------------------------------------------------------------------------------|
 | na_ontap_active_directory             | Yes          | Yes          | 22.2.0                | 9.12.1                         |                                                                                    |
+| na_ontap_active_directory_domain_controllers             | No          | Yes          | 22.7.0                | 9.12.0                         | REST requires ONTAP 9.12.0 or later and private cli for lower ONTAP versions.            
+
 | na_ontap_aggregate                    | Yes          | Yes          | 21.16.0               | 9.6                            |                                                                                    |
 | na_ontap_autosupport                  | Yes          | Yes          | 21.5.0                | 9.6                            |                                                                                    |
 | na_ontap_autosupport_invoke           | Yes          | Yes          | 21.4.1                | 9.6                            |                                                                                    |
