@@ -32,7 +32,6 @@ return values differently than ZAPI you will need to update your playbooks to wo
 
 ### Deprecated Modules
 The following modules do not have REST equivalent APIs. They will stop working on any ONTAP release after the CY22-Q4 release.
-  - na_ontap_cg_snapshot
   - na_ontap_file_directory_policy
   - na_ontap_svm_options
   - na_ontap_quota_policy
@@ -49,7 +48,7 @@ The following modules do not have REST equivalent APIs. They will stop working o
 | na_ontap_bgp_peer_group                      | No           | Yes          | 22.0.0                | 9.7                            |                                                                                    |
 | na_ontap_broadcast_domain                    | Yes          | Yes          | 21.15.0               | 9.6                            |                                                                                    |
 | na_ontap_broadcast_domain_ports              | Yes          | No           |                       |                                | Deprecated, use na_ontap_ports                                                     |
-| na_ontap_cg_snapshot                         | Yes          | No           |                       |                                | No REST equivalent                                                                 |
+| na_ontap_cg_snapshot                         | Yes          | Yes          | 22.8.0                | 9.10.1                         |                                                                                    |
 | na_ontap_cifs                                | Yes          | Yes          | 21.17.0               | 9.6                            |                                                                                    |
 | na_ontap_cifs_acl                            | Yes          | Yes          | 21.17.0               | 9.6                            |                                                                                    |
 | na_ontap_cifs_local_group                    | No           | Yes          | 22.1.0                | 9.10.1                         | This module is REST only and requires ONTAP 9.10.1.                                |
